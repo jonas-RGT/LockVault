@@ -24,7 +24,7 @@ contract LockVaultTest is Test {
     address public bob = makeAddr("bob");
     address public treasury = makeAddr("treasury");
 
-    // 1e9 reward tokens per second per 1e18 staked 
+    // 1e9 reward tokens per second per 1e18 staked
     uint256 constant BASE_RATE = 1e9;
     int256 constant ETH_PRICE = 2_000 * 1e8; // $2,000
 
